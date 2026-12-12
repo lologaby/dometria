@@ -1,0 +1,110 @@
+# Builds dometria Studio from the encrypted build input in studio/ and attaches it to a draft release.
+# The draft stays private until the owner publishes it.
+name: studio
+
+on:
+  push:
+    branches: [main]
+    paths: ["studio/**", ".github/workflows/studio.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: studio
+
+env:
+  VERSION: "0.1.0"
+  TAG: studio-v0.1.0
+
+jobs:
+  draft:
+    if: github.repository == 'lologaby/dometria'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release edit "$TAG" --notes-file studio/RELEASE_NOTES.md
+          else
+            gh release create "$TAG" --draft --prerelease --target "$GITHUB_SHA" \
+              --title "dometria Studio $VERSION (beta)" --notes-file studio/RELEASE_NOTES.md
+          fi
+
+  mac:
+    needs: draft
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: macos-15
+            arch: apple-silicon
+          - runner: macos-15-intel
+            arch: intel
+    runs-on: ${{ matrix.runner }}
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        id: py311
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-python@v5
+        id: py312
+        with:
+          python-version: "3.12"
+      - name: Build
+        env:
+          STUDIO_KEY: ${{ secrets.STUDIO_BUILD_KEY }}
+        run: |
+          mkdir "$RUNNER_TEMP/s"
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -md sha256 -pass env:STUDIO_KEY \
+            -in studio/source.enc | tar -xz -C "$RUNNER_TEMP/s"
+          bash "$RUNNER_TEMP/s/build/ci-mac.sh" "${{ steps.py312.outputs.python-path }}" \
+            "${{ steps.py311.outputs.python-path }}" "$VERSION" "${{ matrix.arch }}" "$RUNNER_TEMP/dist" \
+            > "$RUNNER_TEMP/build.log" 2>&1 || { tail -40 "$RUNNER_TEMP/build.log"; exit 1; }
+      - name: Attach
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$TAG" "$RUNNER_TEMP"/dist/*.zip --clobber
+
+  windows:
+    needs: draft
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        id: py311
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-python@v5
+        id: py312
+        with:
+          python-version: "3.12"
+      - name: Build
+        env:
+          STUDIO_KEY: ${{ secrets.STUDIO_BUILD_KEY }}
+        run: |
+          T=$(cygpath -u "$RUNNER_TEMP")
+          PY=$(cygpath -u "${{ steps.py312.outputs.python-path }}")
+          PY311=$(cygpath -u "${{ steps.py311.outputs.python-path }}")
+          mkdir "$T/s"
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -md sha256 -pass env:STUDIO_KEY \
+            -in studio/source.enc | tar -xz -C "$T/s"
+          bash "$T/s/build/ci-windows.sh" "$PY" "$PY311" "$VERSION" "$T/dist" \
+            > "$T/build.log" 2>&1 || { tail -40 "$T/build.log"; exit 1; }
+      - name: Attach
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$TAG" "$(cygpath -u "$RUNNER_TEMP")"/dist/*.zip --clobber

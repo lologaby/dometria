@@ -46,15 +46,13 @@ dometria. is built around a simple idea: being in control of your home should fe
 
 The desktop companion for Mac and Windows. Studio prepares the picture of your home on your own computer, then hands it back to your iPhone.
 
-Beta builds are published in [Releases](https://github.com/lologaby/dometria/releases).
-
 <br>
 
 ## Built with
 
 Swift &nbsp;·&nbsp; SwiftUI &nbsp;·&nbsp; Swift Concurrency &nbsp;·&nbsp; Apple-native frameworks &nbsp;·&nbsp; XCTest &nbsp;·&nbsp; Xcode
 
-Designed for iOS 26 and iPadOS 26.
+Designed for iOS 26 and iPadOS 26. dometria Studio runs on macOS and Windows.
 
 ## Status
 

@@ -10,7 +10,7 @@ No open-source license or general permission for commercial reuse is granted. Al
 
 ## dometria Studio builds
 
-`studio/source.enc` is an encrypted build input. It is used only by this repository's automated build to produce official dometria Studio binaries, published in Releases. No license is granted to it or to the binaries beyond the terms in each release. The third-party software included in each build, and its licenses, are listed in `THIRD-PARTY-NOTICES.txt` inside every download.
+`studio/source.enc` is an encrypted build input, used only by this repository's automated build to compile dometria Studio. It is not source code published for use, and no license is granted to it. Each build lists the third-party software it includes, and its licenses, in `THIRD-PARTY-NOTICES.txt`.
 
 ## Third-party marks
 

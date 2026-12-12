@@ -38,6 +38,18 @@ dometria. is built around a simple idea: being in control of your home should fe
 
 <br>
 
+## dometria Studio
+
+<p align="center">
+  <img src="assets/screen-studio.png" alt="dometria Studio on a Mac: pair your iPhone, choose an AI engine, and Blender ready" width="100%">
+</p>
+
+The desktop companion for Mac and Windows. Studio prepares the picture of your home on your own computer, then hands it back to your iPhone.
+
+Beta builds are published in [Releases](https://github.com/lologaby/dometria/releases).
+
+<br>
+
 ## Built with
 
 Swift &nbsp;·&nbsp; SwiftUI &nbsp;·&nbsp; Swift Concurrency &nbsp;·&nbsp; Apple-native frameworks &nbsp;·&nbsp; XCTest &nbsp;·&nbsp; Xcode
@@ -46,7 +58,7 @@ Designed for iOS 26 and iPadOS 26.
 
 ## Status
 
-dometria. is in active development and private testing. Its source code is proprietary and is not part of this repository. This page is updated selectively as the product approaches release.
+dometria. is in active development and private testing. Its source code is proprietary and is not published here. This page is updated selectively as the product approaches release.
 
 ## Availability
 
@@ -66,4 +78,4 @@ Designed and developed by **Alex Berrios Mangual**.
 
 ---
 
-<sub>Copyright © 2026 Alex Berrios Mangual. All rights reserved. This repository is a public showcase of a proprietary commercial software product. No source code is distributed here, and no license is granted. See <a href="NOTICE.md">NOTICE</a>. Apple, iPhone, iPad, iPadOS, Swift, SwiftUI, Xcode and App Store are trademarks of Apple Inc. dometria. is an independent product and is not affiliated with or endorsed by Apple Inc.</sub>
+<sub>Copyright © 2026 Alex Berrios Mangual. All rights reserved. This repository is a public showcase of a proprietary commercial software product. No source code is published here, and no license is granted. See <a href="NOTICE.md">NOTICE</a>. Apple, iPhone, iPad, iPadOS, Swift, SwiftUI, Xcode and App Store are trademarks of Apple Inc. dometria. is an independent product and is not affiliated with or endorsed by Apple Inc.</sub>

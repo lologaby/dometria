@@ -17,7 +17,7 @@ dometria. is built around a simple idea: being in control of your home should fe
 <table>
   <tr>
     <td width="44%" align="center" valign="middle">
-      <img src="assets/screen-lights.png" alt="dometria. on iPhone" width="300">
+      <img src="assets/screen-evening.png" alt="A living room at night in dometria., with two warm lights on" width="320">
     </td>
     <td width="56%" valign="middle">
       <h4>Calm by design</h4>

@@ -32,6 +32,12 @@ dometria. is built around a simple idea: being in control of your home should fe
 
 <br>
 
+<p align="center">
+  <img src="assets/screen-light.png" alt="Light controls in dometria.: color temperature and brightness" width="560">
+</p>
+
+<br>
+
 ## Built with
 
 Swift &nbsp;·&nbsp; SwiftUI &nbsp;·&nbsp; Swift Concurrency &nbsp;·&nbsp; Apple-native frameworks &nbsp;·&nbsp; XCTest &nbsp;·&nbsp; Xcode

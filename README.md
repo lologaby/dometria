@@ -52,6 +52,12 @@ Designed and developed by **Alex Berrios Mangual**.
 
 <br>
 
+<p align="center">
+  <img src="assets/footer.jpg" alt="A quiet room at night lit by a single warm lamp, with the dometria. mark" width="100%">
+</p>
+
+<br>
+
 ---
 
 <sub>Copyright © 2026 Alex Berrios Mangual. All rights reserved. This repository is a public showcase of a proprietary commercial software product. No source code is distributed here, and no license is granted. See <a href="NOTICE.md">NOTICE</a>. Apple, iPhone, iPad, iPadOS, Swift, SwiftUI, Xcode and App Store are trademarks of Apple Inc. dometria. is an independent product and is not affiliated with or endorsed by Apple Inc.</sub>

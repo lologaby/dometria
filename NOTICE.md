@@ -12,4 +12,4 @@ No open-source license or general permission for commercial reuse is granted. Al
 
 Apple, iPhone, iPad, iPadOS, Swift, SwiftUI, Xcode, and App Store are trademarks of Apple Inc., registered in the U.S. and other countries and regions. dometria. is an independent product and is not affiliated with, sponsored by, or endorsed by Apple Inc.
 
-Screen imagery shows the app running with demonstration data. Interface elements provided by the operating system remain the property of their respective owners.
+Screen imagery shows the app running with demonstration data. The closing image is an illustrative, AI-generated atmosphere image and does not depict the app or a real home. Interface elements provided by the operating system remain the property of their respective owners.

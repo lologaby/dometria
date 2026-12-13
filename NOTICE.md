@@ -14,8 +14,8 @@ No open-source license or general permission for commercial reuse is granted. Al
 
 ## Third-party marks
 
-Apple, iPhone, iPad, iPadOS, Swift, SwiftUI, Xcode, and App Store are trademarks of Apple Inc., registered in the U.S. and other countries and regions. dometria. is an independent product and is not affiliated with, sponsored by, or endorsed by Apple Inc.
+Apple, iPhone, iPad, iPadOS, Swift, SwiftUI, RoomPlan, Xcode, and App Store are trademarks of Apple Inc., registered in the U.S. and other countries and regions. dometria. is an independent product and is not affiliated with, sponsored by, or endorsed by Apple Inc.
 
-Blender, Claude, Codex, ChatGPT, OpenAI, Anthropic, and Windows are trademarks of their respective owners. dometria Studio works with these products and is not affiliated with, sponsored by, or endorsed by their owners.
+Home Assistant, UniFi, Blender, Claude, Codex, ChatGPT, OpenAI, Anthropic, Netflix, YouTube, Spotify, Disney+, Prime Video, and Windows are trademarks of their respective owners. dometria. works with or shows some of these products and is not affiliated with, sponsored by, or endorsed by their owners.
 
-Screen imagery shows the app running with demonstration data. The closing image is an illustrative, AI-generated atmosphere image and does not depict the app or a real home. Interface elements provided by the operating system remain the property of their respective owners.
+Screen imagery shows the app running in its demonstration mode. The closing image is an illustrative, AI-generated atmosphere image and does not depict the app or a real home. Interface elements provided by the operating system remain the property of their respective owners.

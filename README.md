@@ -27,6 +27,10 @@ In development and in private testing. Not on the App Store yet. Website: [domet
 Supported so far: lights, scenes, climate, robot vacuums, media players and UniFi Network.
 
 <p align="center">
+  <img src="assets/plan.gif" alt="Turning lights off and on from the plan while the AC and the vacuum run" width="100%">
+</p>
+
+<p align="center">
   <img src="assets/screen-evening.png" alt="Living room at night with two lights on" width="320">
   &nbsp;&nbsp;
   <img src="assets/screen-light.png" alt="Color temperature and brightness for one light" width="380">
@@ -46,6 +50,10 @@ Same plan, more room. Built to work handheld or mounted on a wall.
   <img src="assets/ipad-home.webp" alt="iPad home screen" width="45%">
   &nbsp;
   <img src="assets/ipad-clean.webp" alt="Choosing rooms for the robot vacuum on iPad" width="45%">
+</p>
+
+<p align="center">
+  <img src="assets/clean.gif" alt="The robot vacuum moving across the plan in Clean" width="100%">
 </p>
 
 ## dometria Studio

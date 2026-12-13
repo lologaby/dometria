@@ -1,138 +1,92 @@
 <p align="center">
-  <img src="assets/hero.png" alt="dometria. — Your home. In perspective." width="100%">
+  <img src="assets/hero.png" alt="dometria." width="100%">
 </p>
 
-<h3 align="center">Every light, room and device on a living plan of your own home.</h3>
+# dometria.
+
+An iPhone and iPad app for Home Assistant that puts your devices on a floor plan of your own home instead of in lists.
+
+In development and in private testing. Not on the App Store yet. Website: [dometria.io](https://dometria.io)
 
 <p align="center">
-  For iPhone and iPad &nbsp;·&nbsp; In development &nbsp;·&nbsp; Coming soon to the App Store<br>
-  <a href="https://dometria.io"><b>dometria.io</b></a>
+  <img src="assets/iphone-home.webp" alt="Home screen with the floor plan and lights" width="22%">
+  &nbsp;
+  <img src="assets/iphone-lights.webp" alt="Lights grouped by room" width="22%">
+  &nbsp;
+  <img src="assets/iphone-tv.webp" alt="TV remote" width="22%">
+  &nbsp;
+  <img src="assets/iphone-devices.webp" alt="Air conditioner controls" width="22%">
 </p>
 
-<br>
+## How it works
+
+1. **Scan.** Walk each room with an iPhone that has LiDAR. RoomPlan picks up the walls, doors and windows.
+2. **Place.** Your devices come in from Home Assistant. Drag each one to the room it's in.
+3. **Use it.** The plan shows what's happening: which lights are on and how bright, the AC running, the vacuum on its way back to the dock.
+
+Supported so far: lights, scenes, climate, robot vacuums, media players and UniFi Network.
 
 <p align="center">
-  <img src="assets/iphone-home.webp" alt="Home: the plan of the house with every light on it" width="22%">
-  &nbsp;
-  <img src="assets/iphone-lights.webp" alt="Lights, room by room" width="22%">
-  &nbsp;
-  <img src="assets/iphone-tv.webp" alt="A remote for the living room TV" width="22%">
-  &nbsp;
-  <img src="assets/iphone-devices.webp" alt="Devices: the bedroom air conditioner" width="22%">
+  <img src="assets/screen-evening.png" alt="Living room at night with two lights on" width="320">
+  &nbsp;&nbsp;
+  <img src="assets/screen-light.png" alt="Color temperature and brightness for one light" width="380">
 </p>
 
-<br>
+A few rules the UI follows:
 
-dometria. is built around a simple idea: being in control of your home should feel as natural as being in it. Instead of lists of switches, your home appears as a plan of the real thing, and every light, room and device lives where it actually is.
+- Color on the plan means something is on. Everything else stays dark.
+- Animations follow real state, like airflow while the AC runs or the vacuum's position. Nothing moves just to look busy.
+- One main task per screen.
 
-## From scan to light
+## iPad
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4>Scan</h4>
-      <p>Walk each room with LiDAR. Walls, doors and windows fall into place.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h4>Recreate</h4>
-      <p>Photos of each room become its floors, materials and furniture.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h4>Light</h4>
-      <p>Each lamp sits where it really is. Tap one and the plan glows the way the room does.</p>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="44%" align="center" valign="middle">
-      <img src="assets/screen-evening.png" alt="A living room at night in dometria., with two warm lights on" width="320">
-    </td>
-    <td width="56%" valign="middle">
-      <h4>Calm by design</h4>
-      <p>One focus per screen. Deep blacks, glass, and color that appears only where something is actually on.</p>
-      <h4>Motion with meaning</h4>
-      <p>Every animation answers something real: the air leaving the unit, the robot crossing the room. Nothing bounces for attention.</p>
-      <h4>Native through and through</h4>
-      <p>Written in Swift and SwiftUI on Apple's own frameworks, for iPhone and iPad, with no third-party dependencies.</p>
-    </td>
-  </tr>
-</table>
-
-## A companion for your Home Assistant
-
-dometria. connects to the Home Assistant you already run and puts every device on your plan. No new hub, nothing to re-pair, no account.
-
-**Lights** &nbsp;·&nbsp; **Scenes** &nbsp;·&nbsp; **Climate** &nbsp;·&nbsp; **Robot vacuums** &nbsp;·&nbsp; **Media players** &nbsp;·&nbsp; **UniFi Network**
+Same plan, more room. Built to work handheld or mounted on a wall.
 
 <p align="center">
-  <img src="assets/screen-light.png" alt="Light controls in dometria.: color temperature and brightness" width="520">
-</p>
-
-## One plan. Every screen.
-
-In your hand on iPhone. On the wall, the counter or your lap on iPad.
-
-<p align="center">
-  <img src="assets/ipad-home.webp" alt="dometria. on iPad: the home plan with lights, climate and the robot vacuum" width="45%">
+  <img src="assets/ipad-home.webp" alt="iPad home screen" width="45%">
   &nbsp;
-  <img src="assets/ipad-clean.webp" alt="Clean on iPad: rooms chosen on the map and the robot's progress" width="45%">
+  <img src="assets/ipad-clean.webp" alt="Choosing rooms for the robot vacuum on iPad" width="45%">
 </p>
 
 ## dometria Studio
 
+An optional desktop app for macOS and Windows. The iPhone sends it the scan and a few photos of each room. Claude builds the rooms in Blender, and Studio renders them by day, by night and with each lamp on its own. The renders go back to the phone and become your plan.
+
+It runs on your own machine, uses your own Anthropic API key, and stops at a spending limit you set before you start.
+
 <p align="center">
-  <img src="assets/screen-studio.png" alt="dometria Studio on a Mac: pair your iPhone, choose an AI engine, and Blender ready" width="100%">
+  <img src="assets/screen-studio.png" alt="dometria Studio on a Mac" width="100%">
 </p>
 
-<table>
-  <tr>
-    <td width="56%" valign="middle">
-      <h4>Your home, in real light</h4>
-      <p>Send the scan and a few photos to your Mac or PC. Claude models every room in Blender and renders day, night and each lamp on its own. The result comes back to your iPhone as your plan.</p>
-      <p>Runs on Mac and Windows with Blender. Claude is billed to your own Anthropic key, with a limit you set first.</p>
-    </td>
-    <td width="44%" align="center" valign="middle">
-      <img src="assets/studio-ready.jpg" alt="A finished home in dometria Studio, ready on the iPhone" width="300">
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/studio-ready.jpg" alt="A finished home in Studio" width="300">
+</p>
 
-## Your home stays yours
+## Privacy
 
-- **Local by design.** Talks straight to your Home Assistant, on your own network.
-- **No account.** Nothing to sign up for.
-- **Keys stay in Keychain.** Your access token and AI key stay on your device.
-- **AI on your terms.** Optional, with your own key, and the cost shown before you create.
+- The app talks to Home Assistant directly on your network. There's no dometria server in between and no account.
+- Your Home Assistant token and API key stay in the Keychain.
+- AI features are optional. You use your own key and see the cost before anything runs.
+
+## Requirements
+
+- iOS or iPadOS 26
+- A Home Assistant instance
+- An iPhone with LiDAR, for scanning
+- For Studio: a Mac or Windows PC with Blender
 
 ## Built with
 
-Swift &nbsp;·&nbsp; SwiftUI &nbsp;·&nbsp; Swift Concurrency &nbsp;·&nbsp; RoomPlan &nbsp;·&nbsp; Apple-native frameworks &nbsp;·&nbsp; XCTest &nbsp;·&nbsp; Xcode
+Swift, SwiftUI, Swift Concurrency, RoomPlan and XCTest. The iOS app has no third-party dependencies.
 
-Designed for iOS 26 and iPadOS 26. dometria Studio runs on macOS and Windows.
+## About this repository
 
-## Status
+This repository holds screenshots and notes, not the app. The source code is closed. See [NOTICE](NOTICE.md).
 
-dometria. is in active development and private testing. Its source code is proprietary and is not published here. This page is updated selectively as the product approaches release.
-
-## Availability
-
-Coming soon to the App Store, for iPhone and iPad with iOS 26. Requires Home Assistant. Scanning needs an iPhone with LiDAR. Pricing will be announced at launch.
-
-## Developer
-
-Designed and developed by **Alex Berrios Mangual**.
-Website: [dometria.io](https://dometria.io) &nbsp;·&nbsp; Contact: [support@dometria.io](mailto:support@dometria.io)
-
-<br>
+Built by **Alex Berrios Mangual** · [support@dometria.io](mailto:support@dometria.io)
 
 <p align="center">
-  <img src="assets/footer.jpg" alt="A quiet room at night lit by a single warm lamp, with the dometria. mark" width="100%">
+  <img src="assets/footer.jpg" alt="" width="100%">
 </p>
 
-<br>
-
----
-
-<sub>Copyright © 2026 Alex Berrios Mangual. All rights reserved. This repository is a public showcase of a proprietary commercial software product. No source code is published here, and no license is granted. See <a href="NOTICE.md">NOTICE</a>. Apple, iPhone, iPad, iPadOS, Swift, SwiftUI, RoomPlan, Xcode and App Store are trademarks of Apple Inc. Home Assistant, UniFi, Blender, Claude and Anthropic are trademarks of their respective owners. dometria. is an independent product and is not affiliated with or endorsed by Apple Inc. or any of these owners.</sub>
+<sub>Copyright © 2026 Alex Berrios Mangual. All rights reserved. Apple, iPhone, iPad, iPadOS, Swift, SwiftUI, RoomPlan and App Store are trademarks of Apple Inc. Home Assistant, UniFi, Blender, Claude and Anthropic belong to their respective owners. dometria. is not affiliated with or endorsed by any of them.</sub>
